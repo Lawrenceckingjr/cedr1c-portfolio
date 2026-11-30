@@ -1,10 +1,10 @@
 {
  "schema": "cedr1c-benchmarks/1",
- "note": "Every figure comes from a recorded run of the named project. Conditions and caveats travel with each figure. All LeadGate data is synthetic; none of this is client work.",
+ "note": "Every figure comes from a recorded run of the named project. Conditions and caveats travel with each figure. All LeadGate data is synthetic.",
  "projects": {
   "leadgate": {
    "title": "LeadGate",
-   "summary": "A self-hosted lead-intake service built on n8n: validate, de-duplicate, score, classify with an optional local AI model, store, notify, and recover from component failures. Self-directed project.",
+   "summary": "A self-hosted lead-intake service built on n8n: validate, de-duplicate, score, classify with an optional local AI model, store, notify, and recover from component failures. Independent research and development project.",
    "run_date": "2026-11-29/30",
    "envelope": "single Docker host, about 20,000 leads/day average, bursts of 10 leads/s for 5 minutes, synthetic data"
   },
@@ -16,7 +16,7 @@
   },
   "dragon_forge": {
    "title": "Dragon Forge",
-   "summary": "A local text-and-image-to-video pipeline benchmark: a 30-second, 60 fps, three-shot clip generated on a consumer AMD GPU with a second GPU for helper roles. Self-directed research project.",
+   "summary": "A local text-and-image-to-video pipeline benchmark: a 30-second, 60 fps, three-shot clip generated on a consumer AMD GPU with a second GPU for helper roles. Independent research project.",
    "run_date": "2026-11-08",
    "envelope": "one machine, one run, research benchmark"
   }

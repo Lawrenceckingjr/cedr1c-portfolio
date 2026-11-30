@@ -16,14 +16,14 @@ An HTTPS gateway with per-client API keys and a body-size limit; a queue; worker
 
 ## How it was tested
 
-Ten gates (security, data protection, integrity, recovery, external integration, scalability, AI reliability, installation, maintainability, hand-off). The criteria and thresholds were written and hash-recorded **before** any fix was made. A deterministic aggregator, with no model involved, computed the verdict from the result files, and each result was tied to a hash of the product code so that stale results were rejected. Every gate carries at least one negative control: a deliberately injected fault that the check must detect.
+Ten gates (security, data protection, integrity, recovery, external integration, scalability, AI reliability, installation, maintainability, hand-off). The criteria and thresholds were written and hash-recorded **before** any fix was made. A deterministic aggregator, with no model involved, computed the verdict from the result files, and each result was tied to a hash of the product code so that stale results were rejected. Qualification gates include negative controls demonstrated to detect deliberately introduced faults; each of the ten gates carries at least one.
 
 ## Results
 
 Throughput and latency are two different questions, so they are reported separately.
 
 - **At the declared burst rate**, 10 leads/s for five minutes: acknowledgement latency p99 of **122 ms**, with **0 of 3,000** leads failed. At twice that rate for a shorter run, p99 was **296 ms**.
-- **Driving it flat out**: **39.63 leads/s** completed over 10,000 leads, but acknowledgement p99 was **3,760 ms**. Both figures are real; they answer different questions, and the second is not comparable with the first.
+- **Under saturation**: **39.63 leads/s** completed over 10,000 leads, but acknowledgement p99 was **3,760 ms**. Both figures are real; they answer different questions, and the second is not comparable with the first.
 - **Faults under load**: after a worker or webhook process kill, or a Redis or Postgres restart, the system returned to processing in at most **107.2 s** against a 120 s bound, with no acknowledged lead lost, duplicated or stranded.
 - **Total loss of the database**: restored from the automatic backup and processing a lead again in **192.7 s**, with the restored table identical to the pre-backup snapshot.
 - **AI classification**: category accuracy **97.5%** and urgency **88.75%** on the held-out half of the evaluation set, against **41.25%** for a rule-only baseline on the same items.
@@ -31,7 +31,7 @@ Throughput and latency are two different questions, so they are reported separat
 
 All conditions and caveats for every figure are in [docs/benchmarks.md](../benchmarks.md).
 
-## What went wrong, and what I did about it
+## Engineering Challenges and Resolutions
 
 The first full pass of the qualification failed half of the gates. The instructive failure was in the recovery gate. My fault injection used `docker kill` to simulate a crash. Docker treats that as an operator stop, so the container's restart policy never engaged and the recovery tests were measuring the wrong thing: they could not converge, and a "pass" there would have meant nothing. I changed the injection to kill the service processes *inside* the container, so the restart policy acts as it would in a real crash. The same cycle found two real product defects (the backup tooling was broken on the shipped image and listed no backups without saying so), which I fixed and covered with checks. The failed passes are kept, not erased, and the repair was limited to two cycles per gate.
 

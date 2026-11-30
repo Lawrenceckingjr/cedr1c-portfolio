@@ -16,7 +16,7 @@ One page of plain HTML and JavaScript: no framework, no accounts, no build step 
 
 **12 checks** pass, covering rounding (payment amounts always add up to the cent, with any remainder absorbed by the last payment), bad dates, bad prices, empty input, the revision limit and fallback behaviour for unknown choices.
 
-## What went wrong, and what I did about it
+## Engineering Challenges and Resolutions
 
 Money rounding is the classic place for a tool like this to be quietly wrong: splitting an amount into 30/40/30 can leave the parts a cent short or over. I wrote a check that tries awkward totals (a single cent, 99.99, 3,333.33) across both payment schedules and requires the parts to sum exactly, then confirmed the check can fail by running it against a deliberately broken version of the rounding code. It failed, as it should. The fix is to let the last payment absorb the remainder.
 

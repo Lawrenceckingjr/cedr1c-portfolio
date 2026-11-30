@@ -21,13 +21,13 @@ These independently developed projects showcase my engineering methodology, tech
 | AI systems architecture, local LLM deployment and evaluation | LeadGate: a locally served model classifying leads, scored on a held-out set against a rule-based baseline ([LG-08](docs/benchmarks.md#lg-08)) |
 | Multimodal AI integration, AMD ROCm and NVIDIA CUDA, cross-GPU orchestration | Dragon Forge: text-and-image-to-video with audio across two GPUs from different vendors, joined through host memory ([case study](docs/case-studies/dragon-forge.md)) |
 | Linux and Docker infrastructure, PostgreSQL, Redis, REST APIs and webhooks, n8n workflow engineering | LeadGate: an HTTPS gateway, queue mode, workers, a database and a notifier, with idempotent delivery ([case study](docs/case-studies/leadgate.md)) |
-| Deterministic acceptance testing, negative controls, fault injection | Criteria frozen before results; every check shown to fail when it should; faults injected under load ([engineering practices](docs/engineering-practices.md)) |
+| Deterministic acceptance testing, negative controls, fault injection | Criteria frozen before results; qualification gates include negative controls demonstrated to detect deliberately introduced faults; faults injected under load ([engineering practices](docs/engineering-practices.md)) |
 | Automated failure recovery and reproducible deployment | Recovery drills and a full database restore ([LG-12](docs/benchmarks.md#lg-12), [LG-14](docs/benchmarks.md#lg-14)); installation on a clean virtual machine |
 | Performance benchmarking and optimization | Latency percentiles at declared rates, saturation behavior, and the Dragon Forge run time, each with its conditions ([benchmarks](docs/benchmarks.md)) |
 | Security-conscious development | Image advisories documented with evidence of reachability; secret-scanned publication |
 | Commercial-readiness and scalability qualification | LeadGate qualified inside a declared envelope, with the envelope and its limits stated ([case study](docs/case-studies/leadgate.md)) |
 | MCP integrations and human-directed, AI-assisted engineering | How the work is built (below) |
-| Technical documentation, resourcefulness and systematic problem-solving | These documents, including the "What went wrong" sections |
+| Technical documentation, resourcefulness and systematic problem-solving | These documents, including the "Engineering Challenges and Resolutions" sections |
 
 ## Headline results
 
@@ -35,10 +35,10 @@ These independently developed projects showcase my engineering methodology, tech
 |---|---|---|
 | LeadGate | **122 ms**<br>Acknowledgement latency p99 at 10 leads/s | 10 leads/s for 5 minutes, synthetic leads, one host. Acknowledgement only, not AI completion. Details: [LG-05](docs/benchmarks.md#lg-05) |
 | LeadGate | **39.63 leads/s**<br>Sustained throughput, completed leads | 10,000 synthetic leads in one run on one host. Saturation testing identified the system's latency trade-offs (next row). Details: [LG-03](docs/benchmarks.md#lg-03) |
-| LeadGate | **3,760 ms**<br>Acknowledgement latency p99 at saturation | Same run as the row above: what clients see when driving it flat out. Not comparable with the 10 leads/s figure. Details: [LG-04](docs/benchmarks.md#lg-04) |
+| LeadGate | **3,760 ms**<br>Acknowledgement latency p99 at saturation | Same run as the row above: observed acknowledgement latency under saturation conditions. Not comparable with the 10 leads/s figure. Details: [LG-04](docs/benchmarks.md#lg-04) |
 | LeadGate | **107.2 s**<br>Worst recovery after a worker, webhook or Redis fault | Process kill or restart under load. Recovery remained within the 120 s acceptance threshold, with approximately 13 s of remaining margin. Details: [LG-12](docs/benchmarks.md#lg-12) |
 | LeadGate | **192.7 s**<br>Full database loss, restore to a processed lead | Whole database volume deleted, then restored from backup. Leads acknowledged after the last backup are lost (50 in this test). Details: [LG-14](docs/benchmarks.md#lg-14) |
-| LeadGate | **97.5%**<br>AI category accuracy, held-out half | 80 held-out synthetic items, labels from two independent labelers. About 2.5 in 100 were still wrong. Details: [LG-08](docs/benchmarks.md#lg-08) |
+| LeadGate | **97.5%**<br>AI category accuracy, held-out half | 97.5% category accuracy across 80 held-out synthetic evaluation items, with labels from two independent labelers; the 2.5% error rate is documented in the limits. Details: [LG-08](docs/benchmarks.md#lg-08) |
 | Dragon Forge | **870.8 s**<br>End-to-end wall time | One run on two local GPUs. The first shot was reused, so this is two fresh generations, not three. Details: [DF-01](docs/benchmarks.md#df-01) |
 | Dragon Forge | **1,803 frames**<br>Assembled clip frame count | A 30.05 s clip at 60 fps and 704×384. Known audio and cut artifacts are listed in the case study. Details: [DF-03](docs/benchmarks.md#df-03) |
 | Scope Sheet Builder | **12 checks**<br>Automated checks passing | The logic of a browser tool: rounding, bad dates, bad prices, empty input. Details: [SB-01](docs/benchmarks.md#sb-01) |
@@ -71,7 +71,7 @@ Every claim, with all of its conditions and caveats, is in [docs/benchmarks.md](
    python3 -m inference_eval.evaluate --url http://127.0.0.1:18088 --n 200   # exit code 0
    kill $SERVER
    ```
-3. **Skim the headline results** above, then read one case study, including its "What went wrong" section.
+3. **Skim the headline results** above, then read one case study, including its "Engineering Challenges and Resolutions" section.
 
 ## How this work was built
 
@@ -82,13 +82,13 @@ Every claim, with all of its conditions and caveats, is in [docs/benchmarks.md](
 
 More on my role and what the work shows: [docs/skills-and-role.md](docs/skills-and-role.md).
 
-## Honest limits
+## Technical Operating Boundaries
 
 The short version is in [docs/limitations.md](docs/limitations.md). The two that matter most: the LeadGate figures are from synthetic data on a single machine, and licensing terms for one of its components restrict commercial use, so none of this is an offer of a product.
 
 ## How the evidence is handled
 
-Criteria were fixed before testing, every check has a negative control that was shown to fail, results are tied to the code that produced them, and failures are kept rather than erased. See [docs/engineering-practices.md](docs/engineering-practices.md) and [docs/provenance.md](docs/provenance.md).
+Criteria were fixed before testing, qualification gates include negative controls demonstrated to detect deliberately introduced faults, results are tied to the code that produced them, and failures are kept rather than erased. See [docs/engineering-practices.md](docs/engineering-practices.md) and [docs/provenance.md](docs/provenance.md).
 
 ## Licence and contact
 

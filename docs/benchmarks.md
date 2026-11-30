@@ -5,7 +5,7 @@ Every figure in this repository is listed here with the conditions it was measur
 How to read this page:
 
 - **Synthetic** means the inputs were generated for testing; no real customer data was used anywhere.
-- **Measured** is a result of a recorded run. **Limitation** is a measured weakness that is disclosed on purpose.
+- **Measured** is a result of a recorded run. **Limitation** is a measured weakness that is stated explicitly.
 - A latency figure and a throughput figure from different runs are not interchangeable. Each row says which run it comes from.
 - Figures were extracted from the original run records by script, then re-derived and compared before this repository was assembled ([provenance](provenance.md)).
 
@@ -14,9 +14,9 @@ How to read this page:
 | Claim | Result | Measured under | Caveats |
 |---|---|---|---|
 | <a id="lg-01"></a>**LG-01** Frozen technical gates passed | **10 of 10** | criteria frozen before any remediation<br>verdict computed by a deterministic aggregator<br>single Docker host (reference workstation), n8n 2.50.3 in queue mode<br>synthetic data | the first full pass had 5 of 10 gates failing; they were remediated and re-run (see the case study)<br>applies only inside the declared envelope; not a certification |
-| <a id="lg-02"></a>**LG-02** Individual checks passed | **165 of 165** | same run as the gate verdict<br>each gate also carries at least one negative control that was shown to detect a fault | a count of checks is a measure of coverage effort, not of quality on its own |
+| <a id="lg-02"></a>**LG-02** Individual checks passed | **165 of 165** | same run as the gate verdict<br>qualification gates include negative controls demonstrated to detect deliberately introduced faults; each gate carries at least one | a count of checks is a measure of coverage effort, not of quality on its own |
 | <a id="lg-03"></a>**LG-03** Sustained throughput, completed leads | **39.63 leads/s** | 10,000 unique synthetic leads, one run<br>single Docker host (reference workstation), n8n 2.50.3 in queue mode<br>enrichment and notification were stand-in services, AI classification not in this run | saturation testing identified the system's latency trade-offs (see the saturation p99 from the same run)<br>single run, not a soak test |
-| <a id="lg-04"></a>**LG-04** Acknowledgement latency p99 at saturation | **3,760 ms** | same 10,000-lead saturation run as the throughput figure<br>time until the sender receives the acknowledgement | this is the latency clients see when driving the system flat out; it is not comparable to the 10 leads/s figure |
+| <a id="lg-04"></a>**LG-04** Acknowledgement latency p99 at saturation | **3,760 ms** | same 10,000-lead saturation run as the throughput figure<br>time until the sender receives the acknowledgement | this is the observed acknowledgement latency under saturation conditions; it is not comparable to the 10 leads/s figure |
 | <a id="lg-05"></a>**LG-05** Acknowledgement latency p99 at 10 leads/s | **122 ms** | 10 leads/s for 300 seconds (3,000 unique synthetic leads)<br>single Docker host (reference workstation), n8n 2.50.3 in queue mode<br>the declared burst ceiling of the envelope | acknowledgement latency only, not time to finish AI classification<br>stand-in enrichment and notification services |
 | <a id="lg-06"></a>**LG-06** Leads failed in the 10 leads/s run | **0 of 3,000** | same 300-second run<br>every lead reconciled by the load generator against the database | none |
 | <a id="lg-07"></a>**LG-07** Acknowledgement latency p99 at 2x the burst rate | **296 ms** | 20 leads/s offered (2,400 synthetic leads)<br>single Docker host (reference workstation), n8n 2.50.3 in queue mode | lasted minutes, not hours<br>no leads were lost, but the run does not prove behaviour at higher or longer overload |

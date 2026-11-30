@@ -52,7 +52,7 @@
    "evidence_id": "LG-QUAL-CHECKS",
    "conditions": [
     "same run as the gate verdict",
-    "each gate also carries at least one negative control that was shown to detect a fault"
+    "qualification gates include negative controls demonstrated to detect deliberately introduced faults; each gate carries at least one"
    ],
    "caveats": [
     "a count of checks is a measure of coverage effort, not of quality on its own"
@@ -91,7 +91,7 @@
     "time until the sender receives the acknowledgement"
    ],
    "caveats": [
-    "this is the latency clients see when driving the system flat out; it is not comparable to the 10 leads/s figure"
+    "this is the observed acknowledgement latency under saturation conditions; it is not comparable to the 10 leads/s figure"
    ],
    "synthetic": true
   },

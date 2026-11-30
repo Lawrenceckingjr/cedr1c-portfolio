@@ -30,5 +30,4 @@ Technical operating boundaries, benchmark conditions and deployment consideratio
 
 ## This repository
 - All rights reserved: viewing and evaluating only, no redistribution or reuse without permission (see [LICENSE](../LICENSE)).
-- No sanitized resume is included because no approved copy was available.
 - Approved promotional footage and comparison media are published on the website ([documentary](https://cedr1c.app/#documentary), [media evidence](https://cedr1c.app/#media-evidence)). Private original production assets, proprietary workflows and source material are not included here.

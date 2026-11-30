@@ -1,3 +1,4 @@
+# Copyright (c) 2026 CEDR1C. All rights reserved. Evaluation use only; see LICENSE in the repository root.
 """Deterministic synthetic dataset: short support-style messages with a category and an urgency label. No real data."""
 from __future__ import annotations
 

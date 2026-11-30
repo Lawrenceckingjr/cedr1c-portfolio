@@ -1,0 +1,30 @@
+Copyright (c) 2026 CEDR1C. All rights reserved.
+
+This repository is a curated portfolio. It is public so that prospective clients,
+collaborators and reviewers can read and evaluate the work.
+
+PERMITTED, without asking
+- Reading and viewing everything in this repository.
+- Running the sample in samples/inference-eval on your own machine, unmodified, to
+  evaluate it.
+- Linking to this repository, and quoting short excerpts with attribution for review
+  or discussion.
+
+NOT PERMITTED without prior written permission from CEDR1C (contact@cedr1c.app)
+- Copying, republishing or redistributing any part of this repository, in whole or
+  in part, in any medium.
+- Commercial use, or incorporating any part of it into a product or service.
+- Creating derivative works, adaptations or repurposed versions.
+- Using any text, code, data, diagrams or media here to train, fine-tune or build
+  datasets for machine-learning or AI models, or for automated text and data mining,
+  to the fullest extent the law allows. All such rights are reserved.
+
+NO IMPLIED LICENCE
+Publication, public visibility, or the absence of a technical barrier does not grant
+any licence. Nothing in this repository is licensed under an open-source licence.
+
+THIRD PARTIES
+Software, models and trademarks mentioned here belong to their owners and remain under
+their own terms; none is included in this repository. See THIRD_PARTY.md.
+
+This notice states legal terms. It is not a technical protection against copying.

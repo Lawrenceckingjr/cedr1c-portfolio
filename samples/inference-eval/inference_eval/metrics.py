@@ -1,3 +1,4 @@
+# Copyright (c) 2026 CEDR1C. All rights reserved. Evaluation use only; see LICENSE in the repository root.
 """Evaluation maths: accuracy, per-class and macro F1, confusion matrix, and nearest-rank latency percentiles."""
 from __future__ import annotations
 

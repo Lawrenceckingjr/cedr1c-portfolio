@@ -1,7 +1,7 @@
-# Licence status
+# Rights and licence
 
-**No licence has been applied to this repository yet.** Until the author chooses one, all rights are reserved.
+**All rights reserved.** See [LICENSE](LICENSE) for the exact terms.
 
-If you are reviewing this work to evaluate it, you are welcome to read it and to run the sample locally. Please do not redistribute it or use it commercially without asking first: contact@cedr1c.app.
+In short: you are welcome to read this work and to run the sample locally to evaluate it. Copying or redistributing it, commercial use, derivative works, and using it as AI-training or dataset material need written permission: contact@cedr1c.app.
 
-See [THIRD_PARTY.md](THIRD_PARTY.md) for the licences of software the case studies mention.
+See [THIRD_PARTY.md](THIRD_PARTY.md) for the terms of software the case studies mention; none of it is included here.

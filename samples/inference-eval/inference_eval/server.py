@@ -1,3 +1,4 @@
+# Copyright (c) 2026 CEDR1C. All rights reserved. Evaluation use only; see LICENSE in the repository root.
 """A tiny HTTP model server (standard library only).
 
 POST /v1/classify  {"text": "..."}  ->  {"category", "urgency", "confidence", "model"}

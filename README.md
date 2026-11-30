@@ -74,6 +74,6 @@ Criteria were fixed before testing, every check has a negative control that was 
 
 ## Licence and contact
 
-No licence has been granted for this repository yet, so all rights are reserved for now. Reading it and running the sample to evaluate my work is welcome. See [LICENSE_STATUS.md](LICENSE_STATUS.md).
+Copyright © 2026 CEDR1C. All rights reserved. Reading this work and running the sample locally to evaluate it is welcome. Copying or redistributing it, commercial use, derivative works, and use as AI-training or dataset material need written permission. Nothing here is open-source licensed. See [LICENSE](LICENSE).
 
 Contact: contact@cedr1c.app · Site: [cedr1c.app](https://cedr1c.app)

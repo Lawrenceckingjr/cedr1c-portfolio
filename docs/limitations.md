@@ -29,6 +29,6 @@ Short, plain, and meant to be read before the numbers.
 - A small, focused tool; the checks cover its logic, not a customer deployment.
 
 ## This repository
-- No licence has been granted yet (see [LICENSE_STATUS.md](../LICENSE_STATUS.md)).
+- All rights reserved: viewing and evaluating only, no redistribution or reuse without permission (see [LICENSE](../LICENSE)).
 - No sanitized resume is included because no approved copy was available.
 - No video or still from Dragon Forge is included because publication has not been cleared.

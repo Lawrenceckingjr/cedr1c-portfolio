@@ -1,3 +1,4 @@
+# Copyright (c) 2026 CEDR1C. All rights reserved. Evaluation use only; see LICENSE in the repository root.
 """Tests for inference_eval. Standard library only: run with `python3 -m unittest discover -s tests -v`."""
 import contextlib
 import io

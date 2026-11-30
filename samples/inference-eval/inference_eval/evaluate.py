@@ -1,3 +1,4 @@
+# Copyright (c) 2026 CEDR1C. All rights reserved. Evaluation use only; see LICENSE in the repository root.
 """Evaluate any HTTP classifier that speaks the /v1/classify contract against a deterministic synthetic dataset.
 
 Exit codes: 0 = quality bar met, 1 = quality bar not met, 2 = could not evaluate (no successful responses).

@@ -3,10 +3,10 @@
 Short, plain, and meant to be read before the numbers.
 
 ## Applies to everything here
-- **Self-directed work.** No client, no customer, no testimonials, and nothing deployed for anyone else. The only live items are the static CEDR1C site and the Scope Sheet Builder on it.
-- **AI-assisted.** Most code and documentation was written with an AI coding assistant. I define the acceptance criteria, review, test and decide what stays.
+- **Independent R&D projects.** LeadGate and Dragon Forge are independent research and development systems and have not been deployed for third parties. The live items are the static CEDR1C site and the Scope Sheet Builder on it.
+- **AI-assisted implementation.** Code and documentation were largely produced by an AI coding assistant under my architecture, acceptance criteria, review and testing.
 - **One machine, one run.** Results come from a single reference workstation. Nothing was tested on other hardware, and minimum hardware requirements are **not** established.
-- **No certifications, no penetration test.** No SOC 2, ISO 27001, GDPR, HIPAA or PCI claim is made.
+- **Qualification, not certification.** The results are engineering qualification against criteria fixed in advance. They are not formal regulatory or organizational certifications (SOC 2, ISO 27001, GDPR, HIPAA, PCI), and no external penetration test was performed.
 
 ## LeadGate
 - Synthetic data only; stand-in enrichment and notification services in the capacity runs.
@@ -26,7 +26,7 @@ Short, plain, and meant to be read before the numbers.
 - The model and its community components are third-party; their licence terms have not been verified for commercial use, and no weights are included.
 
 ## Scope Sheet Builder
-- A small, focused tool; the checks cover its logic, not a customer deployment.
+- A focused browser tool; the checks cover its logic only.
 
 ## This repository
 - All rights reserved: viewing and evaluating only, no redistribution or reuse without permission (see [LICENSE](../LICENSE)).

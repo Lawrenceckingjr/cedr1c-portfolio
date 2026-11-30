@@ -1,6 +1,6 @@
 # inference-eval
 
-**A demonstration, not client work.** A tiny classifier server and an evaluator for it, using only the Python standard library. The "models" are deterministic rule-based mocks and every input is synthetic.
+**A demonstration of the serving and evaluation approach.** A compact classifier server and an evaluator for it, using only the Python standard library. The "models" are deterministic rule-based mocks and every input is synthetic.
 
 ## Why it exists
 To show, in a few hundred lines, the pieces around a model that tend to be skipped: a clear serving contract with input validation, an evaluator with proper metrics and latency percentiles, an exit code that CI can act on, and tests that prove the evaluator reports a **bad** model as a failure.

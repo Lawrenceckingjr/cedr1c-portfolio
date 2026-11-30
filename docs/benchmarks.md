@@ -9,7 +9,7 @@ How to read this page:
 - A latency figure and a throughput figure from different runs are not interchangeable. Each row says which run it comes from.
 - Figures were extracted from the original run records by script, then re-derived and compared before this repository was assembled ([provenance](provenance.md)).
 
-## LeadGate (self-directed project, synthetic data, one machine)
+## LeadGate (independent project, synthetic data, one machine)
 
 | Claim | Result | Measured under | Caveats |
 |---|---|---|---|
@@ -33,7 +33,7 @@ How to read this page:
 | <a id="lg-16"></a>**LG-16** Clean install from the delivery archive | **153 s** | fresh virtual machine: 4 vCPU, 8 GB RAM, Ubuntu 24.04 minimal cloud image, Docker 29.1.3<br>second install after uninstall took less time | anonymous registry pulls are rate-limited; installation needs registry access |
 | <a id="lg-17"></a>**LG-17** High-severity image advisories documented as not reachable | **8 advisories** | each documented with evidence that it is not reachable in this configuration<br>point-in-time scan of the public vulnerability database | cannot be patched in place; must be rescanned before every upgrade<br>no penetration test; no compliance certification is claimed |
 
-## Dragon Forge (self-directed research project, one machine, one run)
+## Dragon Forge (independent research project, one machine, one run)
 
 | Claim | Result | Measured under | Caveats |
 |---|---|---|---|
@@ -51,4 +51,4 @@ How to read this page:
 
 | Claim | Result | Measured under | Caveats |
 |---|---|---|---|
-| <a id="sb-01"></a>**SB-01** Automated checks passing | **12 checks** | run on 2026-11-30 against the source that is live at cedr1c.app/scope-builder<br>covers rounding so payments add up to the cent, bad dates, bad prices, empty input, and the revision limit | small, focused tool: the checks are about its logic, not about a customer deployment<br>a deliberately broken rounding routine was shown to fail these checks when the tool was built |
+| <a id="sb-01"></a>**SB-01** Automated checks passing | **12 checks** | run on 2026-11-30 against the source that is live at cedr1c.app/scope-builder<br>covers rounding so payments add up to the cent, bad dates, bad prices, empty input, and the revision limit | focused browser tool: the checks cover its logic only, not accessibility audits across devices or unusual browsers<br>a deliberately broken rounding routine was shown to fail these checks when the tool was built |

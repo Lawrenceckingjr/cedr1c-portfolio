@@ -10,7 +10,7 @@
   },
   "scope_sheet_builder": {
    "title": "Scope Sheet Builder",
-   "summary": "A small browser tool that turns a few answers into a written project scope with a payment schedule that adds up to the cent. Self-initiated sample; runs entirely in the browser.",
+   "summary": "A browser tool that turns a few answers into a written project scope with a payment schedule that adds up to the cent. Independent project; runs entirely in the browser.",
    "run_date": "2026-11-30",
    "envelope": "static page, no backend, no data leaves the browser"
   },
@@ -521,7 +521,7 @@
     "covers rounding so payments add up to the cent, bad dates, bad prices, empty input, and the revision limit"
    ],
    "caveats": [
-    "small, focused tool: the checks are about its logic, not about a customer deployment",
+    "focused browser tool: the checks cover its logic only, not accessibility audits across devices or unusual browsers",
     "a deliberately broken rounding routine was shown to fail these checks when the tool was built"
    ],
    "synthetic": true

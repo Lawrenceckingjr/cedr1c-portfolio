@@ -1,8 +1,8 @@
 # Dragon Forge: a 30-second, 60 fps clip generated locally on a consumer GPU
 
-Dragon Forge is a benchmark of a local text-and-image-to-video pipeline: can one workstation, with a consumer AMD GPU doing the generation and a second GPU handling helper roles, produce a multi-shot clip without a hosted service? In the final run it assembled a **30.05 s** clip of **1,803 frames** at 60 fps, **704×384**, in **870.8 s** wall time, with **0 events** out-of-memory events.
+Dragon Forge is a benchmark of a local text-and-image-to-video pipeline: can one workstation, with a consumer AMD GPU doing the generation and a second GPU handling helper roles, produce a multi-shot clip without a hosted service? In the final run it assembled a **30.05 s** clip of **1,803 frames** at 60 fps, **704×384**, in **870.8 s** wall time, with **0** out-of-memory events.
 
-*Self-directed research project. Code and report were written with an AI coding assistant and reviewed by a separate, independent agent run. No client, no customer.*
+*Independent research and development project. Code and report were produced with AI-assisted implementation and reviewed by a separate, independent agent run.*
 
 ![Dragon Forge pipeline](../diagrams/dragon-forge-pipeline.svg)
 

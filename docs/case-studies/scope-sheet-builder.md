@@ -1,8 +1,8 @@
-# Scope Sheet Builder: a small tool that writes down what is included
+# Scope Sheet Builder: a browser tool that writes down what is included
 
 The Scope Sheet Builder turns a few answers into a plain-language project scope: goal, deliverables, exclusions, timeline, revision rounds, a payment schedule that adds up to the cent, and hand-off terms. It is live and free to try at [cedr1c.app/scope-builder](https://cedr1c.app/scope-builder).
 
-*Self-initiated sample. Built with an AI coding assistant; reviewed and tested by me. Not client work.*
+*Independent project. AI-assisted implementation; reviewed and tested by me.*
 
 ## The problem
 
@@ -18,8 +18,8 @@ One page of plain HTML and JavaScript: no framework, no accounts, no build step 
 
 ## What went wrong, and what I did about it
 
-Money rounding is the classic place for a small tool to be quietly wrong: splitting an amount into 30/40/30 can leave the parts a cent short or over. I wrote a check that tries awkward totals (a single cent, 99.99, 3,333.33) across both payment schedules and requires the parts to sum exactly, then confirmed the check can fail by running it against a deliberately broken version of the rounding code. It failed, as it should. The fix is to let the last payment absorb the remainder.
+Money rounding is the classic place for a tool like this to be quietly wrong: splitting an amount into 30/40/30 can leave the parts a cent short or over. I wrote a check that tries awkward totals (a single cent, 99.99, 3,333.33) across both payment schedules and requires the parts to sum exactly, then confirmed the check can fail by running it against a deliberately broken version of the rounding code. It failed, as it should. The fix is to let the last payment absorb the remainder.
 
 ## What this does not show
 
-It is a small, focused tool. The checks cover its logic, not a customer deployment, accessibility audits across devices, or behaviour under unusual browsers.
+The checks cover the tool's logic, not accessibility audits across devices or behaviour under unusual browsers.

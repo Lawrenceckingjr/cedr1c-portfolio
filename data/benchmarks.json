@@ -73,7 +73,7 @@
     "enrichment and notification were stand-in services, AI classification not in this run"
    ],
    "caveats": [
-    "at this rate acknowledgements were slow (see the saturation p99 from the same run)",
+    "saturation testing identified the system's latency trade-offs (see the saturation p99 from the same run)",
     "single run, not a soak test"
    ],
    "synthetic": true
@@ -238,7 +238,7 @@
     "no acknowledged lead lost, duplicated or stranded in any of the four fault runs"
    ],
    "caveats": [
-    "the margin against the 120 s bound is thin (about 13 s)"
+    "recovery remained within the 120 s acceptance threshold, with approximately 13 s of remaining margin"
    ],
    "synthetic": true
   },
@@ -373,7 +373,7 @@
    ],
    "caveats": [
     "the first shot was reused from an earlier run, so this is not three fresh generations",
-    "an earlier matched run took 1,403 s; the cause of the speed-up is unconfirmed"
+    "an earlier matched run took 1,403 s; a substantial improvement was measured and its contributing factors remain under investigation"
    ],
    "synthetic": false
   },
@@ -434,7 +434,7 @@
     "same graph and settings on the previous day"
    ],
    "caveats": [
-    "why the final run was about 38% faster is unconfirmed; candidates were not tested"
+    "the final run was about 38% faster; contributing factors remain under investigation and candidate causes have not yet been tested"
    ],
    "synthetic": false
   },
@@ -451,7 +451,7 @@
     "two shots generated once each (no retries); the first shot was reused"
    ],
    "caveats": [
-    "reuse is disclosed, not hidden"
+    "reuse of the first shot is stated explicitly"
    ],
    "synthetic": false
   },

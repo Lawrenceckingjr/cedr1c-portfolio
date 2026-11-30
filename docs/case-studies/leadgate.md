@@ -2,7 +2,7 @@
 
 LeadGate is a self-hosted lead-intake service built on n8n. In a frozen qualification suite it passed **10 of 10** technical gates and **165 of 165** individual checks, inside a declared envelope, on synthetic data, on one machine. This page explains what that does and does not mean.
 
-*Independent research and development project. AI-assisted implementation under my architecture and acceptance criteria; I reviewed the work and ran the checks.*
+*Independent research and development project, built with the human-directed, AI-assisted method described in [how this work was built](../../README.md#how-this-work-was-built).*
 
 ![LeadGate architecture](../diagrams/leadgate-architecture.svg)
 

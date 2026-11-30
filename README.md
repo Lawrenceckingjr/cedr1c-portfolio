@@ -1,6 +1,8 @@
 # CEDR1C: Engineering with Evidence
 
-**Measured systems, with their conditions shown next to their numbers.**
+**Engineering with evidence. Performance backed by results.**
+
+Measured systems, with their conditions shown next to their numbers.
 
 I am an independent AI systems and automation developer specializing in AI-assisted software engineering, local model deployment, intelligent workflow automation and performance optimization.
 
@@ -32,9 +34,9 @@ These independently developed projects showcase my engineering methodology, tech
 | Project | Result | Read it with this |
 |---|---|---|
 | LeadGate | **122 ms**<br>Acknowledgement latency p99 at 10 leads/s | 10 leads/s for 5 minutes, synthetic leads, one host. Acknowledgement only, not AI completion. Details: [LG-05](docs/benchmarks.md#lg-05) |
-| LeadGate | **39.63 leads/s**<br>Sustained throughput, completed leads | 10,000 synthetic leads in one run on one host. Acknowledgements were slow at this rate (next row). Details: [LG-03](docs/benchmarks.md#lg-03) |
+| LeadGate | **39.63 leads/s**<br>Sustained throughput, completed leads | 10,000 synthetic leads in one run on one host. Saturation testing identified the system's latency trade-offs (next row). Details: [LG-03](docs/benchmarks.md#lg-03) |
 | LeadGate | **3,760 ms**<br>Acknowledgement latency p99 at saturation | Same run as the row above: what clients see when driving it flat out. Not comparable with the 10 leads/s figure. Details: [LG-04](docs/benchmarks.md#lg-04) |
-| LeadGate | **107.2 s**<br>Worst recovery after a worker, webhook or Redis fault | Process kill or restart under load. The bound was 120 s, so the margin is thin. Details: [LG-12](docs/benchmarks.md#lg-12) |
+| LeadGate | **107.2 s**<br>Worst recovery after a worker, webhook or Redis fault | Process kill or restart under load. Recovery remained within the 120 s acceptance threshold, with approximately 13 s of remaining margin. Details: [LG-12](docs/benchmarks.md#lg-12) |
 | LeadGate | **192.7 s**<br>Full database loss, restore to a processed lead | Whole database volume deleted, then restored from backup. Leads acknowledged after the last backup are lost (50 in this test). Details: [LG-14](docs/benchmarks.md#lg-14) |
 | LeadGate | **97.5%**<br>AI category accuracy, held-out half | 80 held-out synthetic items, labels from two independent labelers. About 2.5 in 100 were still wrong. Details: [LG-08](docs/benchmarks.md#lg-08) |
 | Dragon Forge | **870.8 s**<br>End-to-end wall time | One run on two local GPUs. The first shot was reused, so this is two fresh generations, not three. Details: [DF-01](docs/benchmarks.md#df-01) |

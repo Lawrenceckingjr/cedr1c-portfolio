@@ -2,7 +2,7 @@
 
 The Scope Sheet Builder turns a few answers into a plain-language project scope: goal, deliverables, exclusions, timeline, revision rounds, a payment schedule that adds up to the cent, and hand-off terms. It is live and free to try at [cedr1c.app/scope-builder](https://cedr1c.app/scope-builder).
 
-*Independent project. AI-assisted implementation; reviewed and tested by me.*
+*Independent project, built with the human-directed, AI-assisted method described in [how this work was built](../../README.md#how-this-work-was-built).*
 
 ## The problem
 

@@ -20,4 +20,4 @@
 | Technical writing | These documents; each states conditions and limits. |
 
 ## Scope of the evidence
-The capabilities above are shown by the projects in this repository, each documented with its conditions and limits. Qualification here means engineering verification against criteria fixed in advance; it is distinct from formal regulatory or organizational certification, which is not claimed. Implementation was AI-assisted under my direction, and assisted code is presented as such.
+The capabilities above are shown by the projects in this repository, each documented with its conditions and limits. Qualification here means engineering verification against criteria fixed in advance; it is distinct from formal regulatory or organizational certification, which is not claimed. The extent of AI-assisted implementation is stated in the Method section above and in [limitations](limitations.md).

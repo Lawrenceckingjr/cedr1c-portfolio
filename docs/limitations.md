@@ -1,0 +1,34 @@
+# Limitations
+
+Short, plain, and meant to be read before the numbers.
+
+## Applies to everything here
+- **Self-directed work.** No client, no customer, no testimonials, and nothing deployed for anyone else. The only live items are the static CEDR1C site and the Scope Sheet Builder on it.
+- **AI-assisted.** Most code and documentation was written with an AI coding assistant. I define the acceptance criteria, review, test and decide what stays.
+- **One machine, one run.** Results come from a single reference workstation. Nothing was tested on other hardware, and minimum hardware requirements are **not** established.
+- **No certifications, no penetration test.** No SOC 2, ISO 27001, GDPR, HIPAA or PCI claim is made.
+
+## LeadGate
+- Synthetic data only; stand-in enrichment and notification services in the capacity runs.
+- Single host: no high availability, no multi-host scaling, no long soak test.
+- Recovery after a component fault took up to 107.2 s against a 120 s bound: a thin margin.
+- Total storage loss loses leads acknowledged after the last backup (50 leads in the test); the sender must re-send with the same idempotency key.
+- AI classification is probabilistic; about 2.5 in 100 category and about 1 in 9 urgency decisions were wrong on the held-out half of a small set.
+- 8 advisories documented as not reachable in this configuration; a point-in-time scan that must be repeated before any upgrade.
+- n8n's Sustainable Use License limits use to a licensee's own internal business purposes, and Redis 7.4 carries source-available terms; neither is redistributed here, and neither would let me resell or host this for others without a commercial arrangement.
+- In the 2,000-lead fault run, two of four fault commands exited with an error (stale process IDs), so that run evidences only the Postgres and Redis restarts; process-kill evidence comes from the recovery gate.
+
+## Dragon Forge
+- One run, and the first shot was reused, so the timing covers two fresh generations.
+- The speed-up against an earlier matched run is unexplained.
+- True peak memory headroom was not measured.
+- Known artifacts: a loud audio jump at the joins, a two-frame ghost after each cut, softer fresh shots, and a character detail that should not be there. No quality verdict has been made.
+- The model and its community components are third-party; their licence terms have not been verified for commercial use, and no weights are included.
+
+## Scope Sheet Builder
+- A small, focused tool; the checks cover its logic, not a customer deployment.
+
+## This repository
+- No licence has been granted yet (see [LICENSE_STATUS.md](../LICENSE_STATUS.md)).
+- No sanitized resume is included because no approved copy was available.
+- No video or still from Dragon Forge is included because publication has not been cleared.

@@ -14,6 +14,24 @@ Rather than relying on claims alone, I document system behavior, performance ben
 
 These independently developed projects showcase my engineering methodology, technical capabilities and approach to solving complex development challenges. Every figure comes from a recorded run, and each one is printed with the conditions it was measured under.
 
+## New: *The Ascension* documentary (December 2026)
+
+**CEDR1C: The Ascension. Engineering Against the Odds.** A three-minute film about where this work started, the machine it runs on today, what has been verified, and where it goes next: turning capable computers people already own into local intelligence systems.
+
+- Watch or download the 1080p film: [release `ascension-2026-12`](https://github.com/Lawrenceckingjr/cedr1c-portfolio/releases/tag/ascension-2026-12) · On the site: [cedr1c.app/#documentary](https://cedr1c.app/#documentary)
+- Read: [overview, chronology and current status](docs/ascension/README.md) · [evidence manifest](docs/ascension/EVIDENCE_MANIFEST.md) · [benchmark method and comparisons](docs/ascension/BENCHMARK_METHOD.md)
+- The first documentary, *Engineering Against the Odds* (November 2026), stays available on the site: [cedr1c.app/#documentary](https://cedr1c.app/#documentary)
+
+| Result (6 December 2026) | Read it with this |
+|---|---|
+| **35 of 36** native engineering qualification tasks | A local 27-billion-parameter model with an open-source agent, offline. Small in-house maintenance tasks; no comparison with a commercial assistant. |
+| **40** registered capabilities, **11** verified protected | The project's own acceptance runs, not an external audit. |
+| **31 of 31** network-isolation checks | Outbound connections from the protected worker were blocked. |
+| **Up to about 100 tokens per second** from a 27B local model | One diagnostic set of 8 requests with speculative decoding (99.5 to 104.8). Other same-day probes had a median of 92. Not a cross-hardware benchmark. |
+| **3,258** practice attempts in the school | Self-set exercises, own examiner. A learning-acceleration study did not show a gain. |
+
+The conversion of existing computers is a direction, not a released product.
+
 ## What this portfolio demonstrates
 
 | Capability | Where to see it |

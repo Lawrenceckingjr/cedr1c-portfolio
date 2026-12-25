@@ -14,7 +14,24 @@ Rather than relying on claims alone, I document system behavior, performance ben
 
 These independently developed projects showcase my engineering methodology, technical capabilities and approach to solving complex development challenges. Every figure comes from a recorded run, and each one is printed with the conditions it was measured under.
 
-## New: *The Ascension* documentary (December 2026)
+## New: *The Second Draft* documentary (25 December 2026)
+
+**CEDR1C: The Second Draft.** A follow-up to *The Ascension*, about five and a half minutes. Four drafts from the end of a test, the local engine crashed. The saved work survived. The headline from an earlier experiment did not. The film follows the correction and the matched test that replaced it.
+
+- Watch or download the 1080p film and the 45-second vertical cut: [release `second-draft-2026-12`](https://github.com/Lawrenceckingjr/cedr1c-portfolio/releases/tag/second-draft-2026-12) · On the site: [cedr1c.app/#documentary](https://cedr1c.app/#documentary)
+- Read: [overview and companion timeline](docs/second-draft/README.md) · [benchmark method and all 24 paired results](docs/second-draft/METHODS.md) · [evidence manifest](docs/second-draft/EVIDENCE_MANIFEST.md) · [transcript](docs/second-draft/TRANSCRIPT.md) · [paired results (CSV)](data/second_draft_pairs.csv)
+
+| Result (25 December 2026) | Read it with this |
+|---|---|
+| Mean local score **0.4775 to 0.7624** with an engineering checklist added to the prompt | 24 paired runs on two synthetic problem families, equal generation budgets, six shared reserved inputs, 60 seconds per instance. An internal development benchmark. It does not predict a contest placement. |
+| Zero-score selections **10 of 24 to 4 of 24** | Same test. The checklist was higher in 18 runs, lower in 3 and level in 3; in two of the losses the baseline scored 1.0000 and the checklist 0.0000. |
+| **92 of 96** drafts kept through an engine crash | Recovery was manual and took 23 minutes 19 seconds. Automatic recovery is tested in simulation, not verified on a real crash. |
+| **194 of 194** recovered programs given a recorded outcome | 71 champions of synthetic practice families, 121 feasible and kept, 2 infeasible. No result on the main problem set changed. |
+| An earlier, better-looking comparison **withdrawn** | It led with the wrong measure and the two approaches had used 27 and 44 model calls. |
+
+The effect of the checklist on any official problem set, and at a five-minute limit, has not been measured.
+
+## *The Ascension* documentary (6 December 2026)
 
 **CEDR1C: The Ascension. Engineering Against the Odds.** A three-minute film about where this work started, the machine it runs on today, what has been verified, and where it goes next: turning capable computers people already own into local intelligence systems.
 

@@ -1,0 +1,122 @@
+{
+ "film": "CEDR1C: The Second Draft",
+ "published": "2026-12-25",
+ "checked_against_records": "2026-12-25",
+ "benchmark": {
+  "kind": "internal development benchmark",
+  "date": "2026-12-25",
+  "paired_runs": 24,
+  "families": [
+   "mixed-service assignment",
+   "precedence machine scheduling"
+  ],
+  "reserved_inputs": 6,
+  "time_limit_s": 60,
+  "calls_per_approach_per_run": 2,
+  "completed_calls": {
+   "baseline": 48,
+   "checklist": 48
+  },
+  "model_hours": {
+   "baseline": 1.004,
+   "checklist": 1.034
+  },
+  "means": {
+   "baseline": {
+    "assignment": 0.5502,
+    "scheduling": 0.4049,
+    "family_balanced": 0.4775,
+    "zeros": 10
+   },
+   "checklist": {
+    "assignment": 0.8788,
+    "scheduling": 0.6461,
+    "family_balanced": 0.7624,
+    "zeros": 4
+   }
+  },
+  "pairs": {
+   "checklist_higher": 18,
+   "checklist_lower": 3,
+   "ties": 3
+  },
+  "sign_test_two_sided_p": 0.0015,
+  "both_positive_pairs": {
+   "n": 12,
+   "baseline": 0.7884,
+   "checklist": 0.9281
+  },
+  "restart_sensitivity": {
+   "baseline": 0.4516,
+   "checklist": 0.7463
+  },
+  "first_draft_diagnostic": {
+   "public_passes": {
+    "baseline": 11,
+    "checklist": 15
+   },
+   "means": {
+    "baseline": 0.3648,
+    "checklist": 0.4969
+   }
+  },
+  "not_measured": [
+   "official problem sets",
+   "300 second time limit",
+   "contest placement"
+  ]
+ },
+ "earlier_trial": {
+  "first_draft_public_passes": {
+   "baseline": 4,
+   "checklist": 21,
+   "of": 24
+  },
+  "model_calls": {
+   "baseline": 44,
+   "checklist": 27
+  },
+  "planned_measure_pairs": {
+   "better": 14,
+   "worse": 5,
+   "ties": 5
+  },
+  "sign_test_p": 0.064,
+  "status": "descriptive only; recommendation withdrawn"
+ },
+ "crash": {
+  "drafts_saved": 92,
+  "drafts_planned": 96,
+  "downtime": "23 m 19 s",
+  "recovery": "manual; automatic recovery tested in simulation, not verified live"
+ },
+ "recovery_batch": {
+  "programs": 194,
+  "synthetic_family_champions": 71,
+  "feasible_kept": 121,
+  "infeasible": 2,
+  "closed_utc": "2026-12-21T01:05Z",
+  "main_problem_set_champions_changed": 0
+ },
+ "evidence_ids": [
+  "SD-CRASH-01",
+  "SD-CRASH-02",
+  "ASC-QUAL-01",
+  "SD-BENCH-HW",
+  "SD-ILLUS-01",
+  "SD-RULE-01",
+  "SD-E26-01",
+  "SD-QUEUE-01",
+  "SD-194-01",
+  "SD-RE1-01",
+  "SD-GX2-01",
+  "SD-TX-01",
+  "SD-TX-02",
+  "SD-TX-03",
+  "SD-TX-04",
+  "SD-TX-05",
+  "SD-CUT-01",
+  "SD-NEXT-01",
+  "SD-NEXT-02"
+ ]
+}
